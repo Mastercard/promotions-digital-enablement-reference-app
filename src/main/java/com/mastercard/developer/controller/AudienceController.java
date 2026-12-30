@@ -79,7 +79,7 @@ public class AudienceController {
                 return response;
             }
         } catch (ApiException ex) {
-            log.error("Method : createAudience, Message : Failed to created the audience");
+            log.error("Method : createAudience, Message : Failed to create the audience");
             throw new InvalidRequest(ex.getResponseBody());
         }
         throw new InvalidRequest(HttpStatus.BAD_REQUEST);

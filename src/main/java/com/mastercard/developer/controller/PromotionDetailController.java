@@ -33,7 +33,7 @@ public class PromotionDetailController {
     *
     * @param promotionId      Promotion Identifier (required)
     * @return Call to execute
-    * @throws InvalidRequest If fail to validate input values and serialize the request body object
+    * @throws InvalidRequest If it fails to validate input values or serialize the request body object
     */
     @GetMapping(value = "/promotions/{id}/details")
     public PromotionDetail getPromotionDetails(@PathVariable(value = "id") String promotionId,

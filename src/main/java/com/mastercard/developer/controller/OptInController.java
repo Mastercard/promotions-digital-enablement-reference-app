@@ -42,7 +42,7 @@ public class OptInController {
     *
     * @param optInCreateValueBeanList request (required)
     * @return ApiResponse;
-    * @throws InvalidRequest If fail to parse input payload and fails to validate input values
+    * @throws InvalidRequest If it fails to parse input payload or to validate input values
     */
 
     @PostMapping(consumes = {"application/json"}, value = {"/promotion-activations"})
@@ -71,7 +71,7 @@ public class OptInController {
     * @param offset           The number of items to offset the start of the list from (optional, default to 0)
     * @param limit            The number of items you want the list to be limited to (optional, default to 25)
     * @return Call to execute
-    * @throws InvalidRequest If fail to validate input values and serialize the request body object
+    * @throws InvalidRequest If it fails to validate input values or serialize the request body object
     */
     @GetMapping(value = "/promotions")
     public Promotions getPromotions(@RequestParam(name = "rewardsCompanyId", required = false) String rewardsCompanyId, @RequestParam(name = "programId", required = false) String programId, @RequestParam(name = "promotionId", required = false) String promotionId, @RequestParam(name = "accountId", required = false) String accountId, @RequestParam(name = "promotion_state", required = false) String promotionState, @RequestParam(name = "offset", required = false, defaultValue = "0") Integer offset, @RequestParam(name = "limit", required = false, defaultValue = "25") Integer limit) {
