@@ -50,7 +50,7 @@ public class ProgressController {
                 return response;
             }
         } catch (ApiException ex) {
-            log.error("Method : getProgress, Message : Failed to get the getProgress");
+            log.error("Method : getProgress, Message : Failed to get the progress");
             throw new InvalidRequest(ex.getResponseBody());
         }
         throw new InvalidRequest(HttpStatus.BAD_REQUEST);

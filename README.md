@@ -106,7 +106,7 @@ Both profiles require encryption/decryption configuration for payload security:
 mastercard.api.encryption-certificate-file=<path-to-encryption.pem>
 mastercard.api.encryption-key-fingerprint=<fingerprint>
 mastercard.api.decryption-key-file-path=<path-to-decryption.p12>
-mastercard.api.decryption-keystore-alias=<alias>
+mastercard.api.decryption-key-alias=<alias>
 mastercard.api.decryption-keystore-password=<password>
 ```
 
@@ -128,4 +128,4 @@ Promotions Digital Enablement service documentation can be found [here](https://
 
 ## Contact us
 
-Please send an email to [apisupport@mastercard.com]() with any questions or feedback you may have.
+Please send an email to [apisupport@mastercard.com](mailto:apisupport@mastercard.com) with any questions or feedback you may have.

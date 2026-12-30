@@ -70,7 +70,7 @@ public class EventController {
             eventService.saveEvent(event);
             return new ResponseEntity<>(HttpStatus.OK);
         } catch (ApiException ex) {
-            log.error("Method : createEvent, Message : Failed to created the event");
+            log.error("Method : createEvent, Message : Failed to create the event");
             throw new InvalidRequest(ex.getResponseBody());
         }
     }
